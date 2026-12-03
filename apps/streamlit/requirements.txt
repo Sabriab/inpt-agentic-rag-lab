@@ -1,0 +1,4 @@
+# Streamlit Community Cloud installs this file (it takes precedence over the root uv.lock
+# because it sits next to the entrypoint). "." installs the ragkit package from the repo root.
+.
+httpx>=0.29.0

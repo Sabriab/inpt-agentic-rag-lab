@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.git
+.venv
+.qdrant
+.cache
+**/__pycache__
+.pytest_cache
+docs
+data/local
+.streamlit/secrets.toml

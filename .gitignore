@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+deploy/*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local data / caches
+.qdrant/
+.cache/
+data/local/
